@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "rows": 12500,
+    "columns": ["timestamp", "user_segment", "session_duration", "conversion"]
+  },
+  "kpis": {
+    "active_users": 8540,
+    "revenue_usd": 125400,
+    "churn_rate": "2.4%",
+    "avg_session": 340
+  },
+  "insights": [
+    "User retention is up 12% among mobile users.",
+    "Conversion rate peaks between 6 PM and 9 PM EST.",
+    "The new landing page has reduced bounce rate by 5%."
+  ],
+  "graphs": [
+    {
+      "type": "line",
+      "title": "Weekly Traffic Trend",
+      "x": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "y": [1200, 1450, 1300, 1600, 1800, 2100, 1950]
+    },
+    {
+      "type": "bar",
+      "title": "Segment Distribution",
+      "x": ["Retail", "Enterprise", "Developer", "SMB"],
+      "y": [4500, 3200, 2800, 2000]
+    },
+    {
+      "type": "area",
+      "title": "Revenue Growth",
+      "x": ["Q1", "Q2", "Q3", "Q4"],
+      "y": [25000, 31000, 28000, 41400]
+    },
+    {
+      "type": "pie",
+      "title": "Conversion Source",
+      "x": ["Direct", "Search", "Social", "Referral"],
+      "y": [40, 35, 15, 10]
+    }
+  ],
+  "forecast": [45000, 48000, 52000, 55000, 60000]
+}

@@ -1,0 +1,21 @@
+date,product,category,revenue,units_sold,region,customer_type
+2024-01-01,Product A,Electronics,1200,3,North,Premium
+2024-01-01,Product B,Electronics,800,2,South,Standard
+2024-01-02,Product C,Home Decor,450,5,West,Standard
+2024-01-02,Product A,Electronics,2400,6,North,Premium
+2024-01-03,Product B,Electronics,400,1,East,Standard
+2024-01-03,Product D,Clothing,150,2,South,Standard
+2024-01-04,Product A,Electronics,400,1,West,Standard
+2024-01-04,Product C,Home Decor,900,10,North,Premium
+2024-01-05,Product E,Clothing,300,3,East,Standard
+2024-01-05,Product B,Electronics,1200,3,South,Premium
+2024-01-06,Product A,Electronics,3600,9,West,Premium
+2024-01-06,Product D,Clothing,450,6,North,Standard
+2024-01-07,Product C,Home Decor,1350,15,East,Premium
+2024-01-07,Product E,Clothing,100,1,South,Standard
+2024-01-08,Product A,Electronics,1200,3,North,Premium
+2024-01-08,Product B,Electronics,800,2,South,Standard
+2024-01-09,Product C,Home Decor,450,5,West,Standard
+2024-01-09,Product A,Electronics,4800,12,North,Premium
+2024-01-10,Product B,Electronics,2000,5,East,Premium
+2024-01-10,Product D,Clothing,150,2,South,Standard
